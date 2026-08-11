@@ -1,6 +1,6 @@
 .home_body{
-    background-color: black;
-    color: white;
+    background-color: white;
+    color: black;
 }
 
 /* Container to keep them side-by-side and centered */
@@ -21,7 +21,7 @@
     flex-direction: column; /* Forces text and buttons to stack vertically */
     align-items: flex-start; /* Aligns everything neatly to the left side */
     gap: 10px; /* Optional: adds a clean 10px space between text and buttons */
-    border: 3px solid white;    /* White border outline */
+    border: 3px solid black;    /* White border outline */
     border-radius: 30px;        /* Softly curves the corners into a rounded rectangle */
     font-size: 500px;
 }
@@ -32,14 +32,14 @@
     height: 500px;
     object-fit: cover;
     border-radius: 15px;         /* Creates a softly rounded rectangular frame instead of an oval */
-    border: 4px solid white;    /* Crisp white outline */
-    background-color: black;
+    border: 4px solid black;    /* Crisp white outline */
+    background-color: white;
     box-sizing: border-box;
 }
 /* Right side styling for a rounded rectangular box with a white outline */
 .profile-right {
-    color: white;
-    border: 3px solid white;    /* White border outline */
+    color: black;
+    border: 3px solid black;    /* White border outline */
     border-radius: 30px;        /* Softly curves the corners into a rounded rectangle */
     padding: 40px;
     width: 500px;               /* Set a fixed or max width for the text rectangle */
@@ -62,7 +62,7 @@
 
 /* The black background box */
 .feature-box-connected {
-    background-color: black;
+    background-color: white;
     padding: 20px 10px;
     overflow: auto; 
     width: 100%;
@@ -85,11 +85,11 @@ img.gallery {
     height: 500px;
     padding: 0%;
     margin-left: 0px;
-    background-color: black;
+    background-color: white;
     
     /* Add these two lines for curved borders and a white outline */
     border-radius: 15px;         /* Controls how curved the corners are (higher number = rounder) */
-    border: 4px solid white;     /* Creates the white outline (4px thick) */
+    border: 4px solid black;     /* Creates the white outline (4px thick) */
     box-sizing: border-box;      /* Ensures the border fits nicely without breaking the layout */
 }
 
@@ -100,7 +100,7 @@ img.gallery {
     justify-content: center;       
     align-items: center;           
     min-height: 10vh;             
-    background-color: black;     
+    background-color: white;     
   }
   
   .centered-box {
@@ -123,8 +123,8 @@ img.gallery {
         margin: 5% auto; /* Change from "margin: 5%" to "margin: 5% auto" so left/right margins auto-center it */
     
         /* Styling */
-        color: black;
-        background-color: white; /* Combined your duplicate .show_button definitions */
+        color: white;
+        background-color: black; /* Combined your duplicate .show_button definitions */
         border: none;
         border-radius: 6px;
         cursor: pointer;
@@ -154,8 +154,8 @@ img.gallery {
         margin: 5% auto; /* Change from "margin: 5%" to "margin: 5% auto" so left/right margins auto-center it */
     
         /* Styling */
-        color: black;
-        background-color: white; /* Combined your duplicate .show_button definitions */
+        color: white;
+        background-color: black; /* Combined your duplicate .show_button definitions */
         border: none;
         border-radius: 6px;
         cursor: pointer;
@@ -225,7 +225,7 @@ body {
   }
   
   h1 {
-    color: white;
+    color: black;
     margin: 0;
     padding: 60px 40px;
     font-size: 70px;
@@ -243,7 +243,7 @@ body {
   }
   
   section.feature-box {
-    background: white;
+    background: black;
     margin-top: 20px;
     align-items: center;
     justify-content: center;
@@ -251,7 +251,7 @@ body {
   }
   
   section.feature-box-connected {
-    background: black;
+    background: white;
     margin-top: 20px;
     margin-bottom: 20px;
     padding-top: 30px;
@@ -435,7 +435,7 @@ body {
   }
   
   section.feature-box-help {
-    background: white;
+    background: black;
     margin-top: 20px;
     align-items: center;
     justify-content: center;
@@ -508,7 +508,7 @@ body {
     text-align: center;
     margin-top: 30px;
     font-size: 170%;
-    background-color: white;
+    background-color: black;
     margin-bottom: 30px;
   }
   
