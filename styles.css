@@ -1,0 +1,579 @@
+.home_body{
+    background-color: black;
+    color: white;
+}
+
+/* Container to keep them side-by-side and centered */
+.profile-split-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; 
+    margin: 40px auto;
+    width: 100%;
+    max-width: 1000px;
+    box-sizing: border-box;
+    padding-top: 3%;
+}
+
+.profile-right-2 {
+    display: flex;
+    flex-direction: column; /* Forces text and buttons to stack vertically */
+    align-items: flex-start; /* Aligns everything neatly to the left side */
+    gap: 10px; /* Optional: adds a clean 10px space between text and buttons */
+    border: 3px solid white;    /* White border outline */
+    border-radius: 30px;        /* Softly curves the corners into a rounded rectangle */
+    font-size: 500px;
+}
+
+/* Forces the image to be exactly 300px by 500px with a white circle border */
+.circle-pfp {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;         /* Creates a softly rounded rectangular frame instead of an oval */
+    border: 4px solid white;    /* Crisp white outline */
+    background-color: black;
+    box-sizing: border-box;
+}
+/* Right side styling for a rounded rectangular box with a white outline */
+.profile-right {
+    color: white;
+    border: 3px solid white;    /* White border outline */
+    border-radius: 30px;        /* Softly curves the corners into a rounded rectangle */
+    padding: 40px;
+    width: 500px;               /* Set a fixed or max width for the text rectangle */
+    min-height: 500px;          /* Gives it some vertical presence */
+    box-sizing: border-box;
+    font-size: 110%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Trebuchet MS';
+}
+
+.gallery-wrapper {
+    width: 100%;
+    max-width: 1200px; /* Keeps it from stretching too far on large monitors */
+    margin: 0 auto;    /* Centers it horizontally on the screen */
+    padding: 0 20px;   /* Adds breathing room on mobile edges */
+    box-sizing: border-box;
+}
+
+/* The black background box */
+.feature-box-connected {
+    background-color: black;
+    padding: 20px 10px;
+    overflow: auto; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Individual gallery boxes */
+div.gallery_box {
+    width: 30%; 
+    min-width: 250px;
+    height: auto;
+    margin: 1.5%; 
+    float: left;
+    box-sizing: border-box;
+}
+
+img.gallery {
+    vertical-align: middle;
+    width: 400px;
+    height: 500px;
+    padding: 0%;
+    margin-left: 0px;
+    background-color: black;
+    
+    /* Add these two lines for curved borders and a white outline */
+    border-radius: 15px;         /* Controls how curved the corners are (higher number = rounder) */
+    border: 4px solid white;     /* Creates the white outline (4px thick) */
+    box-sizing: border-box;      /* Ensures the border fits nicely without breaking the layout */
+}
+
+
+
+.parent-container {
+    display: flex;                  
+    justify-content: center;       
+    align-items: center;           
+    min-height: 10vh;             
+    background-color: black;     
+  }
+  
+  .centered-box {
+    width: 1000px;
+    height: 500px;
+    background-color:  blue;
+    border: 1px solid #ccc;
+    margin-top: 5%;
+  }
+
+
+    .show_button {
+        /* Layout & Spacing */
+        padding: 12px 24px;
+        font-size: 24px;
+        font-family: 'Brush Script MT', 'Apple Chancery', cursive;
+        font-weight: 500;
+    
+        display: block;
+        margin: 5% auto; /* Change from "margin: 5%" to "margin: 5% auto" so left/right margins auto-center it */
+    
+        /* Styling */
+        color: black;
+        background-color: white; /* Combined your duplicate .show_button definitions */
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        
+        /* Smooth Effects */
+        transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+    
+    .show_button:active {
+        transform: scale(0.98);
+    }
+
+
+    .show_button-1 {
+        /* Layout & Spacing */
+        padding: 12px 24px;
+        font-size: 24px;
+        font-family: 'Brush Script MT', 'Apple Chancery', cursive;
+        font-weight: 500;
+
+        text-decoration: underline;
+
+        height: 50px;
+        width: 300px;
+    
+        display: block;
+        margin: 5% auto; /* Change from "margin: 5%" to "margin: 5% auto" so left/right margins auto-center it */
+    
+        /* Styling */
+        color: black;
+        background-color: white; /* Combined your duplicate .show_button definitions */
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        
+        /* Smooth Effects */
+        transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+    
+    .show_button:active-1 {
+        transform: scale(0.98);
+    }
+body {
+    background: white;
+    color: rgb(75, 75, 75);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* min-width: 1024px; */
+    width: 100%;
+  }
+  
+  body .home {
+    background-image: url(images/home_images/home_title.png);
+    /* background-size: cover; */
+  }
+  
+  body .mission {
+    background-image: url(images/background10.jpg);
+    background-position-y: 35%;
+  }
+  
+  body .about {
+    background-image: url(images/background2.webp);
+  }
+  
+  body .show {
+    background-image: url(images/home_images/home_title.png);
+  }
+  
+  body .connected {
+    background-image: url(images/background9.avif);
+  }
+  
+  header {
+    background-size: 100%;
+    background-position: center;
+    padding: 20px;
+    text-align: center;
+    font-size: 120%;
+  }
+  
+  header .logo {
+    background-image: url("images/logo.png");
+    background-color: transparent;
+    background-size: 100px;
+    background-repeat: no-repeat;
+    /* display: inline-block; */
+    height: 100px;
+    /* position: relative; */
+    width: 100px;
+    /* top: -50px; */
+    margin-top: -20px;
+    float: left;
+    text-align: left;
+    text-indent: -999999999999999999px;
+    margin-left: -10px;
+  }
+  
+  h1 {
+    color: white;
+    margin: 0;
+    padding: 60px 40px;
+    font-size: 70px;
+    text-align: center;
+  }
+  
+  section.mission-box {
+    background: rgb(218, 213, 244);
+    margin: 2%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    padding-right: 1%;
+    padding-left: 1%;
+    border-radius: 2%;
+  }
+  
+  section.feature-box {
+    background: white;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0%;
+  }
+  
+  section.feature-box-connected {
+    background: black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+  
+  .feature-box {
+    /* display: flex; */
+    /* flex-direction: row; */
+    margin: auto;
+  }
+  
+  .feature-box img {
+    border-radius: 10%;
+    width: 45%;
+    margin: 1%;
+    min-width: 380px;
+    margin-left: 2%;
+  }
+  
+  .feature-box img:nth-of-type(2) {
+    width: 48%;
+  }
+  
+  ul {
+    margin: 0;
+    padding: 0px;
+    list-style-type: none;
+  }
+  
+  nav {
+    background-color: rgba(255, 255, 255, 0.649);
+    text-align: right;
+    font-size: 120%;
+    margin: 0px;
+    padding: 20px;
+    min-height: 75px;
+    /* background-clip: content-box, padding-box; */
+    /* padding: 20px 0px 20px 20px; */
+    /* height: 70px; */
+  }
+  
+  @media screen and (min-width: 800px) {
+    li.header:first-child {
+      /* margin-left: -100px; */
+    }
+  }
+  
+  li.header {
+    display: inline-block;
+    margin-right: 20px;
+    margin-top: 15px;
+    /* margin: 0px; */
+    /* padding: 0px; */
+  }
+  
+  .header a.active {
+    background-color: rgba(10, 38, 122, 0.264);
+    padding: 15px;
+  }
+  
+  .header a {
+    color: black;
+    text-decoration: none;
+    padding: 20px;
+  }
+  
+  .header a:hover {
+    background-color: grey;
+  }
+  
+  h2 {
+    color: rgb(202, 77, 152);
+    opacity: 0.9;
+    text-align: center;
+  }
+  
+  button {
+    background-color: rgb(216, 253, 248);
+    border: none;
+    color: rgb(96, 139, 255);
+    border-radius: 7px;
+  }
+  
+  footer {
+    background: rgb(45, 45, 45);
+    text-align: center;
+    padding: 2%;
+    color: rgb(200, 200, 200);
+  }
+  
+  p {
+    margin: 10px;
+  }
+  
+
+  
+
+  
+  img.footer-img {
+    vertical-align: middle;
+    width: 50px;
+    height: 50px;
+    padding: 0%;
+    margin: 0px;
+    border-radius: 8px;
+
+  }
+  
+  div.footer-socials{
+    margin-left: 5px;
+    margin-right: 5px;
+  
+    margin-top: 1%;
+    margin-bottom: 1%;
+  
+  }
+  
+  section.social-footer{
+    display: flex;
+    justify-content: center;
+    margin-left: 10px;
+  }
+  
+  p.footer-text{
+    text-align: center;
+  }
+  
+  img.nonprofit-img {
+    width: 80px;
+    margin-top: 2%;
+    float: right;
+    margin-left: -5%;
+  }
+  
+  span.social-text {
+    font-size: 115%;
+  }
+  
+  .social a {
+    text-decoration: none;
+    color: rgb(75, 75, 75);
+  }
+  
+  img.monetary-img {
+    vertical-align: middle;
+    width: 10%;
+    height: 30%;
+    padding: 0%;
+    margin-left: 0px;
+  }
+  
+  div.monetary {
+    width: 25%;
+    width: 80%;
+    height: 7%;
+    margin: 20px;
+    float: left;
+    margin-left: 10%;
+  
+  }
+  
+  span.monetary-text {
+    font-size: 80%;
+  }
+  
+  .monetary a {
+    text-decoration: none;
+    color: rgb(75, 75, 75);
+  }
+  
+  div.explanation {
+    width: 800px;
+    margin-top: 30px;
+    margin-left: 100px;
+  }
+  
+  section.feature-box-help {
+    background: white;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  div.help-description {
+    background-color: rgb(251, 223, 231);
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 40%;
+    height: 460px;
+    min-width: 340px;
+    border-radius: 10%;
+    padding: 2%;
+    font-size: 130%;
+    flex-direction: row;
+  }
+  
+  h1.home-title {
+    text-shadow: -5px -5px 5px black, 5px -5px 5px black, 5px 5px 5px black,
+      5px 5px 5px black;
+    color: white;
+  }
+  
+  h1.about-title {
+    text-shadow: -2px -2px 0 rgb(82, 0, 100), 2px -2px 0 rgb(82, 0, 100), 2px 2px 0 rgb(82, 0, 100),
+      2px 2px 0 rgb(82, 0, 100);
+    color: white;
+  }
+  
+  h1.help-title {
+    text-shadow:-4px -4px 4px black, 4px -4px 4px black, 4px 4px 4px black,
+    4px 4px 4px black;
+    color: white;
+  }
+  
+  h1.connected-title {
+    text-shadow:-4px -4px 4px rgb(8, 19, 174), 4px -4px 4px rgb(8, 19, 174), 4px 4px 4px rgb(8, 19, 174),
+    4px 4px 4px rgb(8, 19, 174);
+    color: white;
+    padding: 60px 10px;
+  }
+  
+  h1.mission-title {
+    text-shadow: -4px -4px 4px rgb(47, 137, 211), 4px -4px 4px rgb(47, 137, 211), 4px 4px 4px rgb(47, 137, 211),
+    4px 4px 4px rgb(47, 137, 211);
+    color: white;
+  }
+  
+  li.donate {
+    padding: 5px;
+    font-size: 83%;
+    margin-left: 9%;
+  }
+  
+  p.address {
+    margin-left: 20%;
+    margin-bottom: 10px;
+  }
+  
+  p.indent{
+    margin-left: 10%;
+  }
+  
+  div.connected-txt {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 170%;
+    background-color: white;
+    margin-bottom: 30px;
+  }
+  
+  a.home-help-mission {
+    text-decoration: none;
+  }
+  
+  p.misson-text {
+    font-size: 130%;
+    margin-left: 30px;
+    margin-right: 30px;
+    color: rgb(69, 69, 138);
+  }
+  
+  p.doubleDonation {
+    font-size: 180%;
+    margin-top: 5%;
+    text-align: center;
+    color: rgb(44, 44, 92);
+  }
+  
+  p.quote {
+    font-size: 140%;
+    margin-top: 2%;
+    text-align: center;
+    margin-bottom: 4.5%;
+    color: rgb(44, 44, 92);
+  }
+  
+  
+  p.home-txt-1 {
+    font-size: 300%;
+    text-align: center;
+    color: rgb(0, 83, 0);
+    margin-top: 2%;
+  }
+  
+  p.home-txt-2 {
+    font-size: 150%;
+    text-align: center;
+    color: rgb(0, 83, 0);
+    line-height: 150%;
+    margin-bottom: 5%;
+  }
+  
+  
+  .donations {
+    line-height: 6000%;
+  }
+  
+  
+  
+  
+  
+  /* img.nonprofit-img {
+    width: 50px;
+    margin-top: -1%;
+    float: right;
+    margin-left: -5%;
+  } */
+  
+  a {
+    position: relative;
+  }
+  
+  .clear {
+    clear: both;
+  }
